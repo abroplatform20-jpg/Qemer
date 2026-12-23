@@ -1,0 +1,6 @@
+{
+  "name": "Qemer: Echoes of Axum",
+  "description": "An Ethiopian heritage math-memory puzzle game with endless procedural relic boards, pentatonic audio synthesis, and a living shrine diorama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
